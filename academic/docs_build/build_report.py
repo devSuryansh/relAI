@@ -120,7 +120,7 @@ def certificate(b: Builder) -> None:
     b.table(
         [
             ("Signature", "Signature"),
-            ("Mr. Pradeep Kumar", "Prof. Tripti Sharma"),
+            ("Mr. Pradeep Kumar", "Prof. Dr. Tripti Sharma"),
             ("Assistant Professor", "HOD"),
             ("NIET, Gr. Noida", "Department of CSE"),
             ("", "NIET, Gr. Noida"),
@@ -142,7 +142,7 @@ def acknowledgement(b: Builder) -> None:
         "shaped the direction of the work."
     )
     b.paragraph(
-        "We extend our thanks to our esteemed HOD, **Prof. Tripti Sharma**, for her continuous "
+        "We extend our thanks to our esteemed HOD, **Prof. Dr. Tripti Sharma**, for her continuous "
         "motivation and for providing the academic environment and resources that made this "
         "project possible."
     )
